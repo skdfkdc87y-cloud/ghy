@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>Restrictions — Disable Camera</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.disablecamera.restrictions</string>
+			<key>PayloadType</key>
+			<string>com.apple.applicationaccess</string>
+			<key>PayloadUUID</key>
+			<string>1421ffbc-b996-4d4a-88ba-654da7f11337</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>allowCamera</key>
+			<false />
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Profile to disable the device camera.</string>
+	<key>PayloadDisplayName</key>
+	<string>MDM Enrollment Profile</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.disablecamera.profile</string>
+	<key>PayloadOrganization</key>
+	<string>MDM</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>f9476737-3e59-4f9c-929d-8c370828fcb0</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>

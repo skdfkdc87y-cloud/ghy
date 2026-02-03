@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>PayloadType</key><string>Configuration</string>
+  <key>PayloadVersion</key><integer>1</integer>
+  <key>PayloadIdentifier</key><string>vn.toggle.camera.on</string>
+  <key>PayloadUUID</key><string>9f49b2f5-b3bd-4f47-840c-b9d19e05c0e2</string>
+  <key>PayloadDisplayName</key><string>🔓 BẬT CAMERA</string>
+  <key>PayloadContent</key>
+  <array>
+    <dict>
+      <key>PayloadType</key><string>com.apple.applicationaccess</string>
+      <key>PayloadVersion</key><integer>1</integer>
+      <key>PayloadIdentifier</key><string>vn.toggle.camera.on.restriction</string>
+      <key>PayloadUUID</key><string>ef25f5f7-9718-481b-a72c-979af8af7216</string>
+      <key>allowCamera</key><true/>
+    </dict>
+  </array>
+</dict>
+</plist>
